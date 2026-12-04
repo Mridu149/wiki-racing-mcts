@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wiki Racing MCTS Agent</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Wiki Racing MCTS Agent</h1>
+      <p>Semantic PUCT + Bidirectional Backlinks on Live Wikipedia</p>
+    </header>
+
+    <div class="card">
+      <form id="race-form">
+        <div class="form-grid">
+          <div>
+            <label for="start">Start Article</label>
+            <input type="text" id="start" placeholder="e.g. Assam" required />
+          </div>
+          <div>
+            <label for="target">Target Article</label>
+            <input type="text" id="target" placeholder="e.g. Moon landing" required />
+          </div>
+        </div>
+        <button type="submit" id="submit-btn">Start Wiki Race</button>
+      </form>
+    </div>
+
+    <div id="loading" class="card status hidden">
+      Searching Wikipedia links with MCTS...
+    </div>
+
+    <div id="error-box" class="error hidden"></div>
+
+    <div id="results" class="hidden">
+      <div class="card">
+        <h2 id="result-heading"></h2>
+        <div id="path-chain" class="path-chain"></div>
+        <div class="stats">
+          <div>
+            <div class="stat-val" id="stat-hops">-</div>
+            <div class="stat-lbl">Hops</div>
+          </div>
+          <div>
+            <div class="stat-val" id="stat-time">-</div>
+            <div class="stat-lbl">Runtime</div>
+          </div>
+          <div>
+            <div class="stat-val" id="stat-expanded">-</div>
+            <div class="stat-lbl">Expansions</div>
+          </div>
+          <div>
+            <div class="stat-val" id="stat-api">-</div>
+            <div class="stat-lbl">API / Cache</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom: 0.75rem;">MCTS Search Animation</h3>
+        <div class="viz-controls">
+          <button type="button" id="viz-play">▶ Play</button>
+          <button type="button" id="viz-prev" class="secondary">← Prev</button>
+          <button type="button" id="viz-next" class="secondary">Next →</button>
+          <span class="stage-label" id="viz-stage-label">Stage 0 / 0</span>
+        </div>
+        <div class="viz-wrap">
+          <svg id="viz-svg" height="340"></svg>
+        </div>
+        <div class="legend">
+          <span><span class="dot" style="background:#0969da;"></span>Chosen Path</span>
+          <span><span class="dot" style="background:#8c959f;"></span>Explored Candidates (visits / value)</span>
+          <span><span class="dot" style="background:#8250df;"></span>Bidirectional Backlink Shortcut</span>
+          <span><span class="dot" style="background:#1a7f37;"></span>Target Reached</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom: 0.9rem;">Verified Link Path</h3>
+        <div id="hops-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById("race-form");
+    const btn = document.getElementById("submit-btn");
+    const loading = document.getElementById("loading");
+    const errorBox = document.getElementById("error-box");
+    const results = document.getElementById("results");
+
+    let currentTrace = [];
+    let currentStage = 0;
+    let playTimer = null;
+
+    const svgEl = document.getElementById("viz-svg");
+    const stageLbl = document.getElementById("viz-stage-label");
+    const playBtn = document.getElementById("viz-play");
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    function trunc(str, n = 20) {
+      return str.length > n ? str.slice(0, n - 1) + "…" : str;
+    }
+
+    function stopPlay() {
+      if (playTimer) {
+        clearInterval(playTimer);
+        playTimer = null;
+      }
+      playBtn.textContent = "▶ Play";
+    }
+
+    function renderStage(stageIdx) {
+      if (!currentTrace.length) return;
+      currentStage = Math.max(0, Math.min(stageIdx, currentTrace.length - 1));
+      stageLbl.textContent = `Stage ${currentStage + 1} / ${currentTrace.length}`;
+
+      const colW = 220;
+      const padX = 95;
+      const midY = 170;
+      const totalCols = currentStage + 2 + (currentTrace[currentStage].type === "bidir_win" ? 1 : 0);
+      const width = Math.max(700, padX * 2 + (totalCols - 1) * colW);
+      svgEl.setAttribute("width", width);
+      svgEl.setAttribute("viewBox", `0 0 ${width} 340`);
+
+      let edgesHtml = "";
+      let nodesHtml = "";
+
+      const drawNode = (x, y, title, sub, fill, stroke, anim = false) => {
+        const cls = anim ? ' class="anim-in"' : "";
+        return `
+          <g${cls}>
+            <rect x="${x - 78}" y="${y - 20}" width="156" height="40" rx="8"
+                  fill="${fill}" stroke="${stroke}" stroke-width="2" />
+            <text x="${x}" y="${sub ? y - 3 : y + 4}" text-anchor="middle"
+                  font-size="11.5" font-weight="600" fill="#ffffff">${escapeHtml(trunc(title))}</text>
+            ${sub ? `<text x="${x}" y="${y + 12}" text-anchor="middle" font-size="10" fill="#eef4ff">${escapeHtml(sub)}</text>` : ""}
+          </g>`;
+      };
+
+      // Draw start node (column 0)
+      nodesHtml += drawNode(padX, midY, currentTrace[0].current, "Start", "#0969da", "#0550ae");
+
+      // Draw each stage up to currentStage
+      for (let s = 0; s <= currentStage; s++) {
+        const step = currentTrace[s];
+        const x0 = padX + s * colW;
+        const x1 = padX + (s + 1) * colW;
+        const isLatest = s === currentStage;
+
+        if (isLatest) {
+          const cands = step.candidates;
+          const spacing = Math.min(52, 290 / Math.max(cands.length, 1));
+          const startY = midY - ((cands.length - 1) * spacing) / 2;
+
+          cands.forEach((c, idx) => {
+            const cy = startY + idx * spacing;
+            const isChosen = step.chosen.includes(c.title);
+            const isBidir = step.type === "bidir_win" && isChosen;
+            const isDirect = step.type === "direct_win" && isChosen;
+
+            const edgeColor = isDirect ? "#1a7f37" : isBidir ? "#8250df" : isChosen ? "#0969da" : "#c9d1d9";
+            const edgeW = isChosen ? 3 : 1.5;
+            edgesHtml += `<line x1="${x0 + 78}" y1="${midY}" x2="${x1 - 78}" y2="${cy}" stroke="${edgeColor}" stroke-width="${edgeW}" />`;
+
+            const fill = isDirect ? "#1a7f37" : isBidir ? "#8250df" : isChosen ? "#0969da" : "#6e7781";
+            const stroke = isChosen ? "#1f2328" : "#57606a";
+            const sub = step.type === "mcts" ? `N=${c.visits} · Q=${c.value}` : (isBidir ? "Backlink bridge" : "Direct link");
+            nodesHtml += drawNode(x1, cy, c.title, sub, fill, stroke, true);
+
+            if (isBidir && step.chosen.length === 2) {
+              const x2 = padX + (s + 2) * colW;
+              edgesHtml += `<line x1="${x1 + 78}" y1="${cy}" x2="${x2 - 78}" y2="${midY}" stroke="#1a7f37" stroke-width="3" stroke-dasharray="6 3" />`;
+              nodesHtml += drawNode(x2, midY, step.chosen[1], "Target Reached", "#1a7f37", "#116329", true);
+            }
+          });
+        } else {
+          const chosenTitle = step.chosen[0];
+          edgesHtml += `<line x1="${x0 + 78}" y1="${midY}" x2="${x1 - 78}" y2="${midY}" stroke="#0969da" stroke-width="3" />`;
+          nodesHtml += drawNode(x1, midY, chosenTitle, `Hop ${s + 1}`, "#0969da", "#0550ae");
+        }
+      }
+
+      svgEl.innerHTML = edgesHtml + nodesHtml;
+    }
+
+    function initViz(trace) {
+      stopPlay();
+      currentTrace = trace || [];
+      if (!currentTrace.length) {
+        svgEl.innerHTML = "";
+        stageLbl.textContent = "No trace available";
+        return;
+      }
+      renderStage(0);
+      playBtn.click();
+    }
+
+    document.getElementById("viz-prev").addEventListener("click", () => {
+      stopPlay();
+      renderStage(currentStage - 1);
+    });
+
+    document.getElementById("viz-next").addEventListener("click", () => {
+      stopPlay();
+      renderStage(currentStage + 1);
+    });
+
+    playBtn.addEventListener("click", () => {
+      if (playTimer) {
+        stopPlay();
+        return;
+      }
+      if (currentStage >= currentTrace.length - 1) renderStage(0);
+      playBtn.textContent = "⏸ Pause";
+      playTimer = setInterval(() => {
+        if (currentStage < currentTrace.length - 1) {
+          renderStage(currentStage + 1);
+        } else {
+          stopPlay();
+        }
+      }, 1300);
+    });
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const start = document.getElementById("start").value.trim();
+      const target = document.getElementById("target").value.trim();
+      if (!start || !target) return;
+
+      btn.disabled = true;
+      loading.classList.remove("hidden");
+      errorBox.classList.add("hidden");
+      results.classList.add("hidden");
+      stopPlay();
+
+      try {
+        const res = await fetch("/api/race", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ start, target }),
+        });
+        const data = await res.json();
+
+        if (!res.ok || data.error) {
+          throw new Error(data.error || "Something went wrong.");
+        }
+
+        document.getElementById("result-heading").textContent = data.success
+          ? `Path Found in ${data.hops} Hops`
+          : "Target Not Reached Within Step Limit";
+
+        const chain = document.getElementById("path-chain");
+        chain.innerHTML = data.path
+          .map((title) => {
+            const url = `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, "_"))}`;
+            return `<a class="pill" href="${url}" target="_blank" rel="noopener">${escapeHtml(title)}</a>`;
+          })
+          .join('<span class="arrow">→</span>');
+
+        document.getElementById("stat-hops").textContent = data.success ? data.hops : "Failed";
+        document.getElementById("stat-time").textContent = `${data.runtime_sec.toFixed(2)}s`;
+        document.getElementById("stat-expanded").textContent = data.pages_expanded;
+        document.getElementById("stat-api").textContent = `${data.api_calls} / ${data.cache_hits}`;
+
+        const hopsList = document.getElementById("hops-list");
+        hopsList.innerHTML = data.verifications
+          .map((v, idx) => {
+            const detail = v.found
+              ? `<div>Clickable text: <span class="hop-anchor">${escapeHtml(v.anchor)}</span></div>
+                 <div class="hop-snippet">${escapeHtml(v.snippet)}</div>`
+              : `<div class="hop-snippet">Linked via Wikipedia template/redirect.</div>`;
+            return `
+              <div class="hop-item">
+                <div class="hop-title">${idx + 1}. ${escapeHtml(v.src)} → ${escapeHtml(v.dst)}</div>
+                ${detail}
+                <a class="hop-link" href="${v.url}" target="_blank" rel="noopener">Open "${escapeHtml(v.src)}" on Wikipedia ↗</a>
+              </div>`;
+          })
+          .join("");
+
+        results.classList.remove("hidden");
+        initViz(data.trace);
+      } catch (err) {
+        errorBox.textContent = err.message;
+        errorBox.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        loading.classList.add("hidden");
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Large / generated data & cache
+data/wiki_cache.db
+data/embeddings.npy
+data/wikispeedia_paths-and-graph/

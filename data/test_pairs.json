@@ -1,0 +1,2402 @@
+[
+  {
+    "start_id": 912,
+    "target_id": 204,
+    "start_title": "Chromatic_aberration",
+    "target_title": "Alpaca",
+    "optimal_len": 4,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 2253,
+    "target_id": 2006,
+    "start_title": "Johann_Sebastian_Bach",
+    "target_title": "Horn_of_Africa",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1828,
+    "target_id": 1143,
+    "start_title": "H.D.",
+    "target_title": "Dartmoor",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 839,
+    "target_id": 4467,
+    "start_title": "Cello",
+    "target_title": "William_I_of_England",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 712,
+    "target_id": 3456,
+    "start_title": "Brussels",
+    "target_title": "Rhythm_and_blues",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 260,
+    "target_id": 244,
+    "start_title": "Angkor_Wat",
+    "target_title": "Andes",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1905,
+    "target_id": 4139,
+    "start_title": "Henry_Moore",
+    "target_title": "Tooth_development",
+    "optimal_len": 4,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 4464,
+    "target_id": 3436,
+    "start_title": "William_III_of_England",
+    "target_title": "Renormalization",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 1805,
+    "target_id": 3679,
+    "start_title": "Group_(mathematics)",
+    "target_title": "Sheffield",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2278,
+    "target_id": 53,
+    "start_title": "John_Pershing",
+    "target_title": "55_Cancri_c",
+    "optimal_len": 5,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 1307,
+    "target_id": 3462,
+    "start_title": "Edinburgh",
+    "target_title": "Richard_II_of_England",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2787,
+    "target_id": 2276,
+    "start_title": "Mongol_Empire",
+    "target_title": "John_Millington_Synge",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 2757,
+    "target_id": 837,
+    "start_title": "Minnesota",
+    "target_title": "Celine_Dion",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 759,
+    "target_id": 3112,
+    "start_title": "Calvin_Coolidge",
+    "target_title": "Pali_Canon",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2817,
+    "target_id": 2166,
+    "start_title": "Moss",
+    "target_title": "Isambard_Kingdom_Brunel",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 355,
+    "target_id": 3763,
+    "start_title": "Arugula",
+    "target_title": "Somalia",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 4392,
+    "target_id": 1022,
+    "start_title": "Watchmen",
+    "target_title": "Constructivism_(art)",
+    "optimal_len": 3,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 3100,
+    "target_id": 645,
+    "start_title": "Pablo_Picasso",
+    "target_title": "Bolivia",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 4522,
+    "target_id": 2401,
+    "start_title": "X_Window_System",
+    "target_title": "Lake_Toba",
+    "optimal_len": 4,
+    "bibfs_expanded": 8
+  },
+  {
+    "start_id": 2962,
+    "target_id": 1575,
+    "start_title": "Nintendo_Entertainment_System",
+    "target_title": "Francis_of_Assisi",
+    "optimal_len": 3,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 569,
+    "target_id": 375,
+    "start_title": "Betelgeuse_incident",
+    "target_title": "Atlanta,_Georgia",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1866,
+    "target_id": 2370,
+    "start_title": "Harry_Potter",
+    "target_title": "Kuiper_belt",
+    "optimal_len": 3,
+    "bibfs_expanded": 11
+  },
+  {
+    "start_id": 653,
+    "target_id": 1907,
+    "start_title": "Book_of_Common_Prayer",
+    "target_title": "Henry_Morton_Stanley",
+    "optimal_len": 4,
+    "bibfs_expanded": 12
+  },
+  {
+    "start_id": 2988,
+    "target_id": 1332,
+    "start_title": "Northern_Pacific_Railway",
+    "target_title": "Egypt",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3032,
+    "target_id": 2910,
+    "start_title": "Olmec",
+    "target_title": "Neighbours",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 584,
+    "target_id": 1401,
+    "start_title": "Biofuel",
+    "target_title": "Episcopal_polity",
+    "optimal_len": 4,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 4375,
+    "target_id": 2005,
+    "start_title": "War_and_Peace",
+    "target_title": "Horatio_Nelson,_1st_Viscount_Nelson",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 1338,
+    "target_id": 3786,
+    "start_title": "El_Hatillo_Municipality,_Miranda",
+    "target_title": "Space_Invaders",
+    "optimal_len": 4,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 3108,
+    "target_id": 2211,
+    "start_title": "Palazzo_Pitti",
+    "target_title": "James_D._Watson",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 4562,
+    "target_id": 1799,
+    "start_title": "Zheng_He",
+    "target_title": "Greg_LeMond",
+    "optimal_len": 4,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 2656,
+    "target_id": 458,
+    "start_title": "Massospondylus",
+    "target_title": "Banknote",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 1876,
+    "target_id": 262,
+    "start_title": "Hawking_radiation",
+    "target_title": "Anglican_Communion",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2584,
+    "target_id": 3286,
+    "start_title": "Malaspina_Glacier",
+    "target_title": "Population_history_of_American_indigenous_peoples",
+    "optimal_len": 4,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2193,
+    "target_id": 542,
+    "start_title": "J._S._Fry_&_Sons",
+    "target_title": "Belarus",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1728,
+    "target_id": 2577,
+    "start_title": "Glorious_Revolution",
+    "target_title": "Mahatma_Gandhi",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 1741,
+    "target_id": 4089,
+    "start_title": "Goleta,_California",
+    "target_title": "Thomas_Malthus",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 3241,
+    "target_id": 3758,
+    "start_title": "Pliocene",
+    "target_title": "Soil_structure",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1170,
+    "target_id": 2169,
+    "start_title": "Deity",
+    "target_title": "Isis",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 1143,
+    "target_id": 2020,
+    "start_title": "Dartmoor",
+    "target_title": "Hubble's_law",
+    "optimal_len": 4,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 4415,
+    "target_id": 2152,
+    "start_title": "Wernher_von_Braun",
+    "target_title": "Irish_Sea",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3509,
+    "target_id": 3271,
+    "start_title": "Romeo_and_Juliet",
+    "target_title": "Pollution",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 2965,
+    "target_id": 1796,
+    "start_title": "Nitrification",
+    "target_title": "Green_Woodpecker",
+    "optimal_len": 5,
+    "bibfs_expanded": 14
+  },
+  {
+    "start_id": 1133,
+    "target_id": 4174,
+    "start_title": "Daniel_Ellsberg",
+    "target_title": "Triceratops",
+    "optimal_len": 4,
+    "bibfs_expanded": 14
+  },
+  {
+    "start_id": 4042,
+    "target_id": 744,
+    "start_title": "The_Lion,_the_Witch_and_the_Wardrobe",
+    "target_title": "Caesar_cipher",
+    "optimal_len": 4,
+    "bibfs_expanded": 11
+  },
+  {
+    "start_id": 385,
+    "target_id": 898,
+    "start_title": "Attention-deficit_hyperactivity_disorder",
+    "target_title": "Chives",
+    "optimal_len": 4,
+    "bibfs_expanded": 15
+  },
+  {
+    "start_id": 1252,
+    "target_id": 1310,
+    "start_title": "Du_Fu",
+    "target_title": "Edmund_Burke",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3458,
+    "target_id": 520,
+    "start_title": "Richard_Feynman",
+    "target_title": "Battle_of_the_Somme_(1916)",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 3834,
+    "target_id": 4334,
+    "start_title": "Stage_(theatre)",
+    "target_title": "Vinaya",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2059,
+    "target_id": 4532,
+    "start_title": "Hurricane_Mitch",
+    "target_title": "Yeast",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 94,
+    "target_id": 938,
+    "start_title": "Abkhazia",
+    "target_title": "Cleveland,_Ohio",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 4398,
+    "target_id": 2185,
+    "start_title": "Watercolor_painting",
+    "target_title": "Ivory",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 2786,
+    "target_id": 913,
+    "start_title": "Money",
+    "target_title": "Chromatophore",
+    "optimal_len": 4,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 2404,
+    "target_id": 3561,
+    "start_title": "Lake_Vostok",
+    "target_title": "Saint_Lucia",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1295,
+    "target_id": 3716,
+    "start_title": "Economic_inequality",
+    "target_title": "Sirius",
+    "optimal_len": 4,
+    "bibfs_expanded": 12
+  },
+  {
+    "start_id": 26,
+    "target_id": 2157,
+    "start_title": "1st_century",
+    "target_title": "Iron(III)_chloride",
+    "optimal_len": 4,
+    "bibfs_expanded": 21
+  },
+  {
+    "start_id": 4100,
+    "target_id": 1463,
+    "start_title": "Thrush_(bird)",
+    "target_title": "FIFA",
+    "optimal_len": 4,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 4158,
+    "target_id": 871,
+    "start_title": "Train",
+    "target_title": "Chemical_element",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2444,
+    "target_id": 4158,
+    "start_title": "Leo_Tolstoy",
+    "target_title": "Train",
+    "optimal_len": 3,
+    "bibfs_expanded": 8
+  },
+  {
+    "start_id": 1629,
+    "target_id": 1252,
+    "start_title": "Gallium",
+    "target_title": "Du_Fu",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3063,
+    "target_id": 1323,
+    "start_title": "Oregon",
+    "target_title": "Edward_VII_of_the_United_Kingdom",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 4418,
+    "target_id": 4344,
+    "start_title": "West_Flemish",
+    "target_title": "Vitus_Bering",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 4,
+    "target_id": 2655,
+    "start_title": "\u00d3engus_I_of_the_Picts",
+    "target_title": "Mass_media",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 4002,
+    "target_id": 159,
+    "start_title": "Thallium",
+    "target_title": "Akkadian_Empire",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 916,
+    "target_id": 2973,
+    "start_title": "Church_of_Ireland",
+    "target_title": "Nobiin_language",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 645,
+    "target_id": 701,
+    "start_title": "Bolivia",
+    "target_title": "British_monarchy",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 3981,
+    "target_id": 566,
+    "start_title": "Tel_Aviv",
+    "target_title": "Bernard_Hinault",
+    "optimal_len": 4,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 4363,
+    "target_id": 1030,
+    "start_title": "Waheguru",
+    "target_title": "Cook_Islands",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 1051,
+    "target_id": 3893,
+    "start_title": "Costa_Rica",
+    "target_title": "Suffrage",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 4503,
+    "target_id": 1352,
+    "start_title": "WorkChoices",
+    "target_title": "Electron_beam_welding",
+    "optimal_len": 4,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2171,
+    "target_id": 4322,
+    "start_title": "Islamic_republic",
+    "target_title": "Vertebrate",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 3466,
+    "target_id": 1735,
+    "start_title": "Richard_Stallman",
+    "target_title": "Gold(III)_chloride",
+    "optimal_len": 4,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 4417,
+    "target_id": 1647,
+    "start_title": "West_Bank",
+    "target_title": "Gauss's_law",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 4239,
+    "target_id": 3698,
+    "start_title": "Typhoon_Saomai_(2006)",
+    "target_title": "Sickle-cell_disease",
+    "optimal_len": 4,
+    "bibfs_expanded": 14
+  },
+  {
+    "start_id": 991,
+    "target_id": 2030,
+    "start_title": "Common_Hazel",
+    "target_title": "Humanities",
+    "optimal_len": 3,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 1840,
+    "target_id": 524,
+    "start_title": "HTTP_cookie",
+    "target_title": "Beach",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 2769,
+    "target_id": 172,
+    "start_title": "Mixed-breed_dog",
+    "target_title": "Albrecht_D\u00fcrer",
+    "optimal_len": 4,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 4537,
+    "target_id": 1885,
+    "start_title": "Yemen",
+    "target_title": "Helen_Gandy",
+    "optimal_len": 4,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1804,
+    "target_id": 58,
+    "start_title": "Grevy's_Zebra",
+    "target_title": "6th_century",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 581,
+    "target_id": 482,
+    "start_title": "Binomial_nomenclature",
+    "target_title": "Bass_(fish)",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1875,
+    "target_id": 552,
+    "start_title": "Hawk-Eye",
+    "target_title": "Benito_Mussolini",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 257,
+    "target_id": 2706,
+    "start_title": "Angel_shark",
+    "target_title": "Mesopotamia",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 580,
+    "target_id": 4211,
+    "start_title": "Binoculars",
+    "target_title": "Trout",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 1949,
+    "target_id": 2281,
+    "start_title": "History_of_Burnside",
+    "target_title": "John_Tyler",
+    "optimal_len": 3,
+    "bibfs_expanded": 8
+  },
+  {
+    "start_id": 3976,
+    "target_id": 1755,
+    "start_title": "TeX",
+    "target_title": "Grand_Canyon",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 4417,
+    "target_id": 1083,
+    "start_title": "West_Bank",
+    "target_title": "Crow",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 3872,
+    "target_id": 1990,
+    "start_title": "Stone_Age",
+    "target_title": "Ho_Chi_Minh",
+    "optimal_len": 3,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 3874,
+    "target_id": 3334,
+    "start_title": "Storm_of_October_1804",
+    "target_title": "Protein",
+    "optimal_len": 3,
+    "bibfs_expanded": 8
+  },
+  {
+    "start_id": 1559,
+    "target_id": 772,
+    "start_title": "Forth_Bridge_(railway)",
+    "target_title": "Canadian_House_of_Commons",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 794,
+    "target_id": 3531,
+    "start_title": "Capitoline_Triad",
+    "target_title": "Rudyard_Kipling",
+    "optimal_len": 4,
+    "bibfs_expanded": 11
+  },
+  {
+    "start_id": 2902,
+    "target_id": 3469,
+    "start_title": "Nature",
+    "target_title": "Riesling",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3367,
+    "target_id": 3825,
+    "start_title": "Queen_(band)",
+    "target_title": "Sputnik_program",
+    "optimal_len": 4,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 443,
+    "target_id": 806,
+    "start_title": "Bah\u00e1'\u00ed_Faith",
+    "target_title": "Carl_Friedrich_Gauss",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 496,
+    "target_id": 3298,
+    "start_title": "Battle_of_Britain",
+    "target_title": "Potassium_iodide",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 2036,
+    "target_id": 1569,
+    "start_title": "Hundred_Years'_War",
+    "target_title": "France_in_the_American_Revolutionary_War",
+    "optimal_len": 4,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 1558,
+    "target_id": 4393,
+    "start_title": "Forth",
+    "target_title": "Water",
+    "optimal_len": 4,
+    "bibfs_expanded": 16
+  },
+  {
+    "start_id": 3456,
+    "target_id": 1503,
+    "start_title": "Rhythm_and_blues",
+    "target_title": "Fiji",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2281,
+    "target_id": 3789,
+    "start_title": "John_Tyler",
+    "target_title": "Space_Shuttle_Challenger_disaster",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2046,
+    "target_id": 617,
+    "start_title": "Hurricane_Dennis",
+    "target_title": "Blacktip_reef_shark",
+    "optimal_len": 4,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 3630,
+    "target_id": 4508,
+    "start_title": "Scottish_mythology",
+    "target_title": "World_Heritage_Site",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 802,
+    "target_id": 414,
+    "start_title": "Carcinus_maenas",
+    "target_title": "Avocado",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 4428,
+    "target_id": 120,
+    "start_title": "Weyauwega_derailment",
+    "target_title": "Adenosine_triphosphate",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 764,
+    "target_id": 1936,
+    "start_title": "Cambrian_explosion",
+    "target_title": "Himno_Nacional_Mexicano",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1362,
+    "target_id": 3329,
+    "start_title": "Elfin-woods_Warbler",
+    "target_title": "Propaganda",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3978,
+    "target_id": 3943,
+    "start_title": "Technetium",
+    "target_title": "Sydney",
+    "optimal_len": 3,
+    "bibfs_expanded": 8
+  },
+  {
+    "start_id": 1751,
+    "target_id": 3285,
+    "start_title": "Government",
+    "target_title": "Popular_culture_studies",
+    "optimal_len": 4,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 480,
+    "target_id": 1348,
+    "start_title": "Basketball",
+    "target_title": "Electrical_resistance",
+    "optimal_len": 3,
+    "bibfs_expanded": 11
+  },
+  {
+    "start_id": 3198,
+    "target_id": 2172,
+    "start_title": "Phla-Pher\u00e1_languages",
+    "target_title": "Island_Fox",
+    "optimal_len": 5,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 3727,
+    "target_id": 2336,
+    "start_title": "Slovakia",
+    "target_title": "Khartoum",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3465,
+    "target_id": 4552,
+    "start_title": "Richard_O'Connor",
+    "target_title": "Z\u00fcrich",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3986,
+    "target_id": 1268,
+    "start_title": "Television",
+    "target_title": "Dwight_D._Eisenhower",
+    "optimal_len": 3,
+    "bibfs_expanded": 11
+  },
+  {
+    "start_id": 1783,
+    "target_id": 479,
+    "start_title": "Great_Salt_Lake",
+    "target_title": "Basilica_of_Santa_Maria_degli_Angeli",
+    "optimal_len": 4,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 4441,
+    "target_id": 499,
+    "start_title": "White_cliffs_of_Dover",
+    "target_title": "Battle_of_Gettysburg",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 2569,
+    "target_id": 468,
+    "start_title": "Maglev_train",
+    "target_title": "Barley",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 4119,
+    "target_id": 4350,
+    "start_title": "Timken_1111",
+    "target_title": "Vole",
+    "optimal_len": 4,
+    "bibfs_expanded": 11
+  },
+  {
+    "start_id": 1289,
+    "target_id": 465,
+    "start_title": "East_Timor",
+    "target_title": "Barbary_Macaque",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 4160,
+    "target_id": 656,
+    "start_title": "Transit_of_Venus",
+    "target_title": "Borage",
+    "optimal_len": 4,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 1522,
+    "target_id": 561,
+    "start_title": "Flag_of_Belarus",
+    "target_title": "Beriberi",
+    "optimal_len": 4,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 556,
+    "target_id": 1926,
+    "start_title": "Benjamin_Harrison",
+    "target_title": "Hero_of_the_Russian_Federation",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 3307,
+    "target_id": 982,
+    "start_title": "Praseodymium",
+    "target_title": "Comet_Shoemaker-Levy_9",
+    "optimal_len": 3,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 2016,
+    "target_id": 325,
+    "start_title": "Howards_End",
+    "target_title": "Arctic_Circle",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 671,
+    "target_id": 3434,
+    "start_title": "Box_jellyfish",
+    "target_title": "Renaissance_music",
+    "optimal_len": 3,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 4282,
+    "target_id": 2591,
+    "start_title": "University_of_Texas_at_Austin",
+    "target_title": "Mali",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2136,
+    "target_id": 1673,
+    "start_title": "Invasion",
+    "target_title": "George_Eliot",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2573,
+    "target_id": 1955,
+    "start_title": "Magnet",
+    "target_title": "History_of_Greenland",
+    "optimal_len": 5,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 2175,
+    "target_id": 3242,
+    "start_title": "Isles_of_Scilly",
+    "target_title": "Plover",
+    "optimal_len": 4,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 1072,
+    "target_id": 2457,
+    "start_title": "Crime_in_Mexico",
+    "target_title": "Liberia",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3745,
+    "target_id": 2590,
+    "start_title": "Sociocultural_evolution",
+    "target_title": "Maldives",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 594,
+    "target_id": 76,
+    "start_title": "Birth_control",
+    "target_title": "Aachen",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 3754,
+    "target_id": 819,
+    "start_title": "Soil_pH",
+    "target_title": "Caspian_Sea",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 600,
+    "target_id": 4404,
+    "start_title": "Black-backed_Jackal",
+    "target_title": "Weapon",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1746,
+    "target_id": 4144,
+    "start_title": "Gordon_Griffith",
+    "target_title": "Tornado",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2172,
+    "target_id": 1085,
+    "start_title": "Island_Fox",
+    "target_title": "Crusades",
+    "optimal_len": 3,
+    "bibfs_expanded": 16
+  },
+  {
+    "start_id": 2859,
+    "target_id": 563,
+    "start_title": "Music_of_Spain",
+    "target_title": "Berlin",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3589,
+    "target_id": 4450,
+    "start_title": "Sandy_Koufax",
+    "target_title": "Wikisource",
+    "optimal_len": 5,
+    "bibfs_expanded": 18
+  },
+  {
+    "start_id": 2478,
+    "target_id": 4333,
+    "start_title": "Linguistics",
+    "target_title": "Viking",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 64,
+    "target_id": 4543,
+    "start_title": "ABO_blood_group_system",
+    "target_title": "Yorkshire_Dales",
+    "optimal_len": 4,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 2452,
+    "target_id": 848,
+    "start_title": "Levee_failures_in_Greater_New_Orleans,_2005",
+    "target_title": "Ceres_(dwarf_planet)",
+    "optimal_len": 4,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 1100,
+    "target_id": 2166,
+    "start_title": "Curium",
+    "target_title": "Isambard_Kingdom_Brunel",
+    "optimal_len": 3,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 945,
+    "target_id": 876,
+    "start_title": "Cloud",
+    "target_title": "Chernobyl_disaster",
+    "optimal_len": 4,
+    "bibfs_expanded": 8
+  },
+  {
+    "start_id": 4532,
+    "target_id": 1273,
+    "start_title": "Yeast",
+    "target_title": "ECHELON",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2231,
+    "target_id": 2308,
+    "start_title": "Jaws_(film)",
+    "target_title": "Jupiter",
+    "optimal_len": 3,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 1667,
+    "target_id": 2162,
+    "start_title": "Geology_of_the_Grand_Canyon_area",
+    "target_title": "Isaac",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 4140,
+    "target_id": 4002,
+    "start_title": "Tooth_enamel",
+    "target_title": "Thallium",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 2057,
+    "target_id": 416,
+    "start_title": "Hurricane_Lenny",
+    "target_title": "Avro_Lancaster",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 756,
+    "target_id": 3469,
+    "start_title": "Californium",
+    "target_title": "Riesling",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2266,
+    "target_id": 361,
+    "start_title": "John_F._Kennedy",
+    "target_title": "Assyria",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 29,
+    "target_id": 2732,
+    "start_title": "2-8-0",
+    "target_title": "Midway_Atoll",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 1071,
+    "target_id": 2145,
+    "start_title": "Crime_and_Punishment",
+    "target_title": "Iranian_peoples",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 1323,
+    "target_id": 3619,
+    "start_title": "Edward_VII_of_the_United_Kingdom",
+    "target_title": "Science",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 4519,
+    "target_id": 3503,
+    "start_title": "Writing",
+    "target_title": "Roman_mythology",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 79,
+    "target_id": 916,
+    "start_title": "Abac\u00e1",
+    "target_title": "Church_of_Ireland",
+    "optimal_len": 3,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 616,
+    "target_id": 1221,
+    "start_title": "Blackpool",
+    "target_title": "Dolphin",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 4469,
+    "target_id": 295,
+    "start_title": "William_McKinley",
+    "target_title": "Antonio_Vivaldi",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3024,
+    "target_id": 4526,
+    "start_title": "Old_Swiss_Confederacy",
+    "target_title": "Xenon",
+    "optimal_len": 3,
+    "bibfs_expanded": 9
+  },
+  {
+    "start_id": 1213,
+    "target_id": 3520,
+    "start_title": "Distilled_beverage",
+    "target_title": "Royal_Air_Force",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1044,
+    "target_id": 342,
+    "start_title": "Coronation_Street",
+    "target_title": "Arnold_Schwarzenegger",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2525,
+    "target_id": 2987,
+    "start_title": "Louis_Armstrong",
+    "target_title": "Northern_Mariana_Islands",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 326,
+    "target_id": 2931,
+    "start_title": "Arctic_Monkeys",
+    "target_title": "New_York_City",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 842,
+    "target_id": 2897,
+    "start_title": "Celtic_mythology",
+    "target_title": "Nationalism",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3329,
+    "target_id": 1266,
+    "start_title": "Propaganda",
+    "target_title": "Durian",
+    "optimal_len": 4,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 1939,
+    "target_id": 1331,
+    "start_title": "Hip_hop_music",
+    "target_title": "Egg_(food)",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1450,
+    "target_id": 3377,
+    "start_title": "Exploration_of_Mars",
+    "target_title": "Rabbit",
+    "optimal_len": 3,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 2721,
+    "target_id": 3372,
+    "start_title": "Michael_Ramsey",
+    "target_title": "RER",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2032,
+    "target_id": 2185,
+    "start_title": "Humour",
+    "target_title": "Ivory",
+    "optimal_len": 4,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 1304,
+    "target_id": 885,
+    "start_title": "Edema",
+    "target_title": "Chicago_Bears",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3133,
+    "target_id": 317,
+    "start_title": "Parliamentary_system",
+    "target_title": "Archaeology",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3855,
+    "target_id": 1822,
+    "start_title": "Steel",
+    "target_title": "Gustav_Holst",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 1634,
+    "target_id": 3770,
+    "start_title": "Ganges_River",
+    "target_title": "Sound",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2864,
+    "target_id": 2500,
+    "start_title": "Music_of_the_United_States",
+    "target_title": "Local_government_in_the_United_Kingdom",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1864,
+    "target_id": 1826,
+    "start_title": "Harold_Wilson",
+    "target_title": "Gypsum",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 193,
+    "target_id": 1582,
+    "start_title": "Alice's_Adventures_in_Wonderland",
+    "target_title": "Franklin_D._Roosevelt",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 3264,
+    "target_id": 2689,
+    "start_title": "Political_integration_of_India",
+    "target_title": "Mediterranean_Sea",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2282,
+    "target_id": 568,
+    "start_title": "John_Vanbrugh",
+    "target_title": "Beryllium",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 2286,
+    "target_id": 2876,
+    "start_title": "John_von_Neumann",
+    "target_title": "Myxobolus_cerebralis",
+    "optimal_len": 4,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 4173,
+    "target_id": 3274,
+    "start_title": "Tribe",
+    "target_title": "Pompeii",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 4392,
+    "target_id": 2712,
+    "start_title": "Watchmen",
+    "target_title": "Meteor_shower",
+    "optimal_len": 4,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 226,
+    "target_id": 944,
+    "start_title": "Americium",
+    "target_title": "Clothing",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2139,
+    "target_id": 1462,
+    "start_title": "Invertebrate",
+    "target_title": "F-4_Phantom_II",
+    "optimal_len": 5,
+    "bibfs_expanded": 16
+  },
+  {
+    "start_id": 888,
+    "target_id": 3559,
+    "start_title": "Child",
+    "target_title": "Saint_Kitts_and_Nevis",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2831,
+    "target_id": 2569,
+    "start_title": "Mountain_Gorilla",
+    "target_title": "Maglev_train",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3574,
+    "target_id": 4189,
+    "start_title": "Samoa",
+    "target_title": "Troodon",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1557,
+    "target_id": 2086,
+    "start_title": "Fort_de_Chartres",
+    "target_title": "Idolatry",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 13,
+    "target_id": 4259,
+    "start_title": "16_Cygni",
+    "target_title": "Union_Flag",
+    "optimal_len": 4,
+    "bibfs_expanded": 12
+  },
+  {
+    "start_id": 4410,
+    "target_id": 1614,
+    "start_title": "Weight_training",
+    "target_title": "GNOME",
+    "optimal_len": 4,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 2983,
+    "target_id": 3533,
+    "start_title": "North_Sea",
+    "target_title": "Rugby_football",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 573,
+    "target_id": 2704,
+    "start_title": "Bicycle",
+    "target_title": "Merrimack_River",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2571,
+    "target_id": 1020,
+    "start_title": "Magna_Carta",
+    "target_title": "Constitution_of_May_3,_1791",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2533,
+    "target_id": 3345,
+    "start_title": "Lucy,_Lady_Duff-Gordon",
+    "target_title": "Pumpkin",
+    "optimal_len": 4,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 2422,
+    "target_id": 4541,
+    "start_title": "Laurent_Fignon",
+    "target_title": "Yom_Kippur_War",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 1042,
+    "target_id": 1571,
+    "start_title": "Cornea",
+    "target_title": "Francis_Bacon",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 3444,
+    "target_id": 3105,
+    "start_title": "Retina",
+    "target_title": "Pakistan",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 1425,
+    "target_id": 2465,
+    "start_title": "Eukaryote",
+    "target_title": "Life",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3,
+    "target_id": 2489,
+    "start_title": "\u00c9ire",
+    "target_title": "Literature",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2350,
+    "target_id": 1721,
+    "start_title": "Kitsch",
+    "target_title": "Global",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3809,
+    "target_id": 3619,
+    "start_title": "Speed_of_light",
+    "target_title": "Science",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3622,
+    "target_id": 1750,
+    "start_title": "Scotch_College,_Perth",
+    "target_title": "Gottfried_Leibniz",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1390,
+    "target_id": 694,
+    "start_title": "English_monarchs_family_tree",
+    "target_title": "British_Empire",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2324,
+    "target_id": 4222,
+    "start_title": "Karl_Popper",
+    "target_title": "Tupac_Shakur",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 2745,
+    "target_id": 765,
+    "start_title": "Milkshake",
+    "target_title": "Cambridge",
+    "optimal_len": 3,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 1924,
+    "target_id": 2542,
+    "start_title": "Hern\u00e1n_Cort\u00e9s",
+    "target_title": "Luxembourg",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 1840,
+    "target_id": 1631,
+    "start_title": "HTTP_cookie",
+    "target_title": "Game",
+    "optimal_len": 4,
+    "bibfs_expanded": 17
+  },
+  {
+    "start_id": 1207,
+    "target_id": 200,
+    "start_title": "Dingo",
+    "target_title": "Alliterative_verse",
+    "optimal_len": 5,
+    "bibfs_expanded": 16
+  },
+  {
+    "start_id": 378,
+    "target_id": 2005,
+    "start_title": "Atlantic_herring",
+    "target_title": "Horatio_Nelson,_1st_Viscount_Nelson",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 3892,
+    "target_id": 596,
+    "start_title": "Suez_Canal",
+    "target_title": "Bison",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 3730,
+    "target_id": 3395,
+    "start_title": "Smog",
+    "target_title": "Rainforest",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1592,
+    "target_id": 3145,
+    "start_title": "French_Guiana",
+    "target_title": "Paul_McCartney",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 4049,
+    "target_id": 3273,
+    "start_title": "The_Merchant_of_Venice",
+    "target_title": "Polymerase_chain_reaction",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1998,
+    "target_id": 1208,
+    "start_title": "Homo_floresiensis",
+    "target_title": "Dinosaur",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 45,
+    "target_id": 873,
+    "start_title": "4-6-0",
+    "target_title": "Chemistry",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 3482,
+    "target_id": 1792,
+    "start_title": "Robert_Gascoyne-Cecil,_3rd_Marquess_of_Salisbury",
+    "target_title": "Greco-Buddhism",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 1440,
+    "target_id": 4243,
+    "start_title": "Europium",
+    "target_title": "U.S._Route_66",
+    "optimal_len": 4,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 3805,
+    "target_id": 411,
+    "start_title": "Speaker_of_the_British_House_of_Commons",
+    "target_title": "Avacha_Volcano",
+    "optimal_len": 5,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 4566,
+    "target_id": 2041,
+    "start_title": "Zinc_chloride",
+    "target_title": "Hurricane_Andrew",
+    "optimal_len": 4,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 994,
+    "target_id": 3739,
+    "start_title": "Common_agouti",
+    "target_title": "Social_anxiety",
+    "optimal_len": 5,
+    "bibfs_expanded": 14
+  },
+  {
+    "start_id": 1092,
+    "target_id": 3806,
+    "start_title": "Cubeb",
+    "target_title": "Speaker_of_the_United_States_House_of_Representatives",
+    "optimal_len": 4,
+    "bibfs_expanded": 14
+  },
+  {
+    "start_id": 4351,
+    "target_id": 2599,
+    "start_title": "Volga_River",
+    "target_title": "Mancala",
+    "optimal_len": 4,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 3625,
+    "target_id": 4135,
+    "start_title": "Scots_language",
+    "target_title": "Tom_and_Jerry_(MGM)",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 3652,
+    "target_id": 1303,
+    "start_title": "Selenium",
+    "target_title": "Ecuador",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2123,
+    "target_id": 2025,
+    "start_title": "Intel_Corporation",
+    "target_title": "Human",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3969,
+    "target_id": 1959,
+    "start_title": "Taoism",
+    "target_title": "History_of_New_Jersey",
+    "optimal_len": 5,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 2249,
+    "target_id": 3603,
+    "start_title": "Joan_of_Arc",
+    "target_title": "Saurischia",
+    "optimal_len": 4,
+    "bibfs_expanded": 32
+  },
+  {
+    "start_id": 634,
+    "target_id": 2340,
+    "start_title": "Bob_Dylan",
+    "target_title": "Kiev",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 1920,
+    "target_id": 2225,
+    "start_title": "Herbert_Hoover",
+    "target_title": "Jane_Fonda",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2751,
+    "target_id": 2619,
+    "start_title": "Ming_Dynasty",
+    "target_title": "Margaret_Sanger",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 4424,
+    "target_id": 660,
+    "start_title": "Westminster_Abbey",
+    "target_title": "Boston,_Massachusetts",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1133,
+    "target_id": 1235,
+    "start_title": "Daniel_Ellsberg",
+    "target_title": "Double_bass",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1894,
+    "target_id": 3137,
+    "start_title": "Henri_Matisse",
+    "target_title": "Parthenon",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 1251,
+    "target_id": 1752,
+    "start_title": "Drum_and_bass",
+    "target_title": "Government_of_France",
+    "optimal_len": 4,
+    "bibfs_expanded": 8
+  },
+  {
+    "start_id": 526,
+    "target_id": 3398,
+    "start_title": "Bear",
+    "target_title": "Ralph_Nader",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 3339,
+    "target_id": 2710,
+    "start_title": "Psychology",
+    "target_title": "Metamorphic_rock",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 3406,
+    "target_id": 510,
+    "start_title": "Rapping",
+    "target_title": "Battle_of_Sitka",
+    "optimal_len": 5,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 1694,
+    "target_id": 3441,
+    "start_title": "Germany",
+    "target_title": "Republic_of_the_Congo",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3190,
+    "target_id": 160,
+    "start_title": "Philately",
+    "target_title": "Akrotiri_and_Dhekelia",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3116,
+    "target_id": 3907,
+    "start_title": "Palm_oil",
+    "target_title": "Sumo",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 48,
+    "target_id": 2881,
+    "start_title": "47_Ursae_Majoris_c",
+    "target_title": "Nairobi",
+    "optimal_len": 4,
+    "bibfs_expanded": 14
+  },
+  {
+    "start_id": 2446,
+    "target_id": 3194,
+    "start_title": "Leonardo_da_Vinci",
+    "target_title": "Philosophy",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3432,
+    "target_id": 4409,
+    "start_title": "Ren\u00e9_Descartes",
+    "target_title": "Weed",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 4473,
+    "target_id": 1806,
+    "start_title": "William_Shakespeare",
+    "target_title": "Grover_Cleveland",
+    "optimal_len": 4,
+    "bibfs_expanded": 21
+  },
+  {
+    "start_id": 3999,
+    "target_id": 1797,
+    "start_title": "Textile",
+    "target_title": "Greenhouse_effect",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 2235,
+    "target_id": 3570,
+    "start_title": "Jehovah",
+    "target_title": "Saltasaurus",
+    "optimal_len": 5,
+    "bibfs_expanded": 12
+  },
+  {
+    "start_id": 3978,
+    "target_id": 237,
+    "start_title": "Technetium",
+    "target_title": "Anarchism",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3185,
+    "target_id": 2753,
+    "start_title": "Petroleum",
+    "target_title": "Minimum_wage",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3312,
+    "target_id": 1352,
+    "start_title": "Pretoria",
+    "target_title": "Electron_beam_welding",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3828,
+    "target_id": 1045,
+    "start_title": "Sri_Lanka",
+    "target_title": "Corporate_finance",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 4375,
+    "target_id": 220,
+    "start_title": "War_and_Peace",
+    "target_title": "American_Civil_War",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3227,
+    "target_id": 222,
+    "start_title": "Planet",
+    "target_title": "American_Revolutionary_War",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 687,
+    "target_id": 3511,
+    "start_title": "Bretton_Woods_system",
+    "target_title": "Ronald_Reagan",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 1488,
+    "target_id": 411,
+    "start_title": "Fencing",
+    "target_title": "Avacha_Volcano",
+    "optimal_len": 4,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 2131,
+    "target_id": 3105,
+    "start_title": "International_law",
+    "target_title": "Pakistan",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2681,
+    "target_id": 1733,
+    "start_title": "Meat",
+    "target_title": "God",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3724,
+    "target_id": 2677,
+    "start_title": "Slavery",
+    "target_title": "McFly_(band)",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2764,
+    "target_id": 3105,
+    "start_title": "Mississippi_River",
+    "target_title": "Pakistan",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2279,
+    "target_id": 3453,
+    "start_title": "John_Seigenthaler,_Sr.",
+    "target_title": "Rhodium",
+    "optimal_len": 4,
+    "bibfs_expanded": 12
+  },
+  {
+    "start_id": 2066,
+    "target_id": 670,
+    "start_title": "Hydrogen",
+    "target_title": "Bouvet_Island",
+    "optimal_len": 4,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 3852,
+    "target_id": 158,
+    "start_title": "Statistics",
+    "target_title": "Akira_Kurosawa",
+    "optimal_len": 4,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 4418,
+    "target_id": 426,
+    "start_title": "West_Flemish",
+    "target_title": "BBC",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2866,
+    "target_id": 1836,
+    "start_title": "Musical_instrument",
+    "target_title": "HIV",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 562,
+    "target_id": 329,
+    "start_title": "Berkelium",
+    "target_title": "Arecaceae",
+    "optimal_len": 4,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 254,
+    "target_id": 2025,
+    "start_title": "Andromeda_Galaxy",
+    "target_title": "Human",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 1633,
+    "target_id": 166,
+    "start_title": "Ganesha",
+    "target_title": "Albatross",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1248,
+    "target_id": 1954,
+    "start_title": "Drosera_anglica",
+    "target_title": "History_of_Greece",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 1034,
+    "target_id": 3879,
+    "start_title": "Copenhagen",
+    "target_title": "String_theory",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 3021,
+    "target_id": 1374,
+    "start_title": "Olaudah_Equiano",
+    "target_title": "Emotion",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 938,
+    "target_id": 1341,
+    "start_title": "Cleveland,_Ohio",
+    "target_title": "El_Salvador",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2548,
+    "target_id": 885,
+    "start_title": "M*A*S*H_(TV_series)",
+    "target_title": "Chicago_Bears",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 210,
+    "target_id": 2555,
+    "start_title": "Aluminium_chloride",
+    "target_title": "Macau",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 3074,
+    "target_id": 3249,
+    "start_title": "Oslo",
+    "target_title": "Podcasting",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 1624,
+    "target_id": 622,
+    "start_title": "Galeras",
+    "target_title": "Blood_type",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 1989,
+    "target_id": 834,
+    "start_title": "History_of_the_world",
+    "target_title": "Cayman_Islands",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 336,
+    "target_id": 2844,
+    "start_title": "Aristotle",
+    "target_title": "Mummy",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 4364,
+    "target_id": 3509,
+    "start_title": "Wake_Island",
+    "target_title": "Romeo_and_Juliet",
+    "optimal_len": 3,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 3035,
+    "target_id": 564,
+    "start_title": "Omega-3_fatty_acid",
+    "target_title": "Berlin_Wall",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 4144,
+    "target_id": 2795,
+    "start_title": "Tornado",
+    "target_title": "Montenegro",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 103,
+    "target_id": 3441,
+    "start_title": "Acceleration",
+    "target_title": "Republic_of_the_Congo",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 4015,
+    "target_id": 864,
+    "start_title": "The_Cantos",
+    "target_title": "Charlotte's_Web",
+    "optimal_len": 4,
+    "bibfs_expanded": 10
+  },
+  {
+    "start_id": 3551,
+    "target_id": 2967,
+    "start_title": "SD26",
+    "target_title": "Nitrogen_cycle",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 3766,
+    "target_id": 1253,
+    "start_title": "Sony",
+    "target_title": "Dualism_(philosophy_of_mind)",
+    "optimal_len": 4,
+    "bibfs_expanded": 7
+  },
+  {
+    "start_id": 4274,
+    "target_id": 2212,
+    "start_title": "United_States_Virgin_Islands",
+    "target_title": "James_Garfield",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 4408,
+    "target_id": 3960,
+    "start_title": "Weather_map",
+    "target_title": "Talc",
+    "optimal_len": 4,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 3808,
+    "target_id": 3568,
+    "start_title": "Speech_synthesis",
+    "target_title": "Salt",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2198,
+    "target_id": 2640,
+    "start_title": "Jackie_Robinson",
+    "target_title": "Martin_Luther",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 2011,
+    "target_id": 709,
+    "start_title": "House_Sparrow",
+    "target_title": "Bruce_Springsteen",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2284,
+    "target_id": 3692,
+    "start_title": "John_W._Johnston",
+    "target_title": "Shoshone_National_Forest",
+    "optimal_len": 5,
+    "bibfs_expanded": 13
+  },
+  {
+    "start_id": 1997,
+    "target_id": 3806,
+    "start_title": "Homestar_Runner",
+    "target_title": "Speaker_of_the_United_States_House_of_Representatives",
+    "optimal_len": 4,
+    "bibfs_expanded": 15
+  },
+  {
+    "start_id": 3104,
+    "target_id": 2755,
+    "start_title": "Painting",
+    "target_title": "Minmi_(dinosaur)",
+    "optimal_len": 4,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 235,
+    "target_id": 4049,
+    "start_title": "Anaconda",
+    "target_title": "The_Merchant_of_Venice",
+    "optimal_len": 5,
+    "bibfs_expanded": 28
+  },
+  {
+    "start_id": 2662,
+    "target_id": 1489,
+    "start_title": "Matsuo_Bash\u014d",
+    "target_title": "Fennel",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2906,
+    "target_id": 2116,
+    "start_title": "Nazi_Germany",
+    "target_title": "Industry",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 2788,
+    "target_id": 2290,
+    "start_title": "Mongol_invasion_of_Central_Asia",
+    "target_title": "Jonah_Lomu",
+    "optimal_len": 4,
+    "bibfs_expanded": 11
+  },
+  {
+    "start_id": 2263,
+    "target_id": 4553,
+    "start_title": "John_Calvin",
+    "target_title": "ZX_Spectrum",
+    "optimal_len": 4,
+    "bibfs_expanded": 18
+  },
+  {
+    "start_id": 83,
+    "target_id": 4232,
+    "start_title": "Abbas_I_of_Persia",
+    "target_title": "Turquoise",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1565,
+    "target_id": 701,
+    "start_title": "Fox",
+    "target_title": "British_monarchy",
+    "optimal_len": 3,
+    "bibfs_expanded": 4
+  },
+  {
+    "start_id": 1977,
+    "target_id": 3329,
+    "start_title": "History_of_post-Soviet_Russia",
+    "target_title": "Propaganda",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 4002,
+    "target_id": 4548,
+    "start_title": "Thallium",
+    "target_title": "Yugoslavia",
+    "optimal_len": 3,
+    "bibfs_expanded": 6
+  },
+  {
+    "start_id": 1968,
+    "target_id": 3900,
+    "start_title": "History_of_South_Africa_in_the_apartheid_era",
+    "target_title": "Sulfuric_acid",
+    "optimal_len": 3,
+    "bibfs_expanded": 5
+  },
+  {
+    "start_id": 4020,
+    "target_id": 3671,
+    "start_title": "The_Children's_Machine",
+    "target_title": "Seychelles",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 141,
+    "target_id": 762,
+    "start_title": "African_clawed_frog",
+    "target_title": "Cambodia",
+    "optimal_len": 3,
+    "bibfs_expanded": 3
+  },
+  {
+    "start_id": 2410,
+    "target_id": 1815,
+    "start_title": "Language",
+    "target_title": "Guinea-Bissau",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 3312,
+    "target_id": 1993,
+    "start_title": "Pretoria",
+    "target_title": "Hollandic",
+    "optimal_len": 2,
+    "bibfs_expanded": 2
+  },
+  {
+    "start_id": 2508,
+    "target_id": 3023,
+    "start_title": "London_Bridge",
+    "target_title": "Old_Nubian_language",
+    "optimal_len": 4,
+    "bibfs_expanded": 5
+  }
+]

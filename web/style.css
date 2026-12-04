@@ -1,0 +1,276 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f6f7f9;
+  color: #1f2328;
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+header p {
+  color: #57606a;
+  margin-top: 0.35rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin-bottom: 1.25rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: #24292f;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #0969da;
+  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.12);
+}
+
+button {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.75rem;
+  background: #0969da;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0757b5;
+}
+
+button:disabled {
+  background: #8c959f;
+  cursor: not-allowed;
+}
+
+.status {
+  text-align: center;
+  padding: 1rem;
+  font-weight: 500;
+  color: #57606a;
+}
+
+.error {
+  color: #cf222e;
+  background: #ffebe9;
+  border: 1px solid #ff8182;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+}
+
+.path-chain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.pill {
+  background: #ddf4ff;
+  color: #0969da;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.pill:hover {
+  text-decoration: underline;
+}
+
+.arrow {
+  color: #6e7781;
+  font-weight: 700;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  border-top: 1px solid #eaeef2;
+  padding-top: 1rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.stat-val {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.stat-lbl {
+  font-size: 0.78rem;
+  color: #57606a;
+}
+
+.hop-item {
+  border-left: 3px solid #0969da;
+  padding: 0.65rem 1rem;
+  margin-bottom: 0.85rem;
+  background: #f6f8fa;
+  border-radius: 0 6px 6px 0;
+}
+
+.hop-title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.hop-anchor {
+  display: inline-block;
+  background: #fff8c5;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.88rem;
+}
+
+.hop-snippet {
+  font-size: 0.86rem;
+  color: #57606a;
+  margin-top: 0.3rem;
+}
+
+.hop-link {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  color: #0969da;
+  text-decoration: none;
+}
+
+.hop-link:hover {
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
+
+.viz-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.viz-controls button {
+  margin-top: 0;
+  width: auto;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+.viz-controls button.secondary {
+  background: #eaeef2;
+  color: #24292f;
+}
+
+.viz-controls button.secondary:hover {
+  background: #d0d7de;
+}
+
+.stage-label {
+  margin-left: auto;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #57606a;
+}
+
+.viz-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #eaeef2;
+  border-radius: 8px;
+  background: #fafbfc;
+}
+
+.legend {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: #57606a;
+  margin-top: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+@keyframes fadeInNode {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.anim-in {
+  animation: fadeInNode 0.35s ease-out forwards;
+}
