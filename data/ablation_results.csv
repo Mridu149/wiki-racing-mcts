@@ -2,8 +2,8 @@ Agent,Success %,Avg Hops,Len/Opt,Avg Expanded,Avg Time (ms)
 Bi-BFS (Optimal),100.0%,3.14,1.00x,5.9,0.02
 Random Walk,0.3%,11.00,3.67x,15.0,0.04
 Greedy Best-First,63.7%,5.57,1.89x,9.0,0.12
-Vanilla MCTS (50 sims),76.7%,5.11,1.70x,3585.7,13.79
-MCTS + Prior (no TT),82.0%,4.59,1.55x,1273.8,20.99
-MCTS + Prior + TT,83.0%,4.29,1.44x,1191.1,20.15
-MCTS + Prior + TT + Hub,84.0%,4.27,1.42x,1148.6,20.50
-Full MCTS (+BiDir +AdaptC),96.0%,3.67,1.16x,433.7,8.74
+Vanilla MCTS (50 sims),76.7%,5.11,1.70x,3585.7,16.46
+MCTS + Prior (no TT),82.0%,4.59,1.55x,1273.8,20.13
+MCTS + Prior + TT,83.0%,4.29,1.44x,1191.1,19.24
+MCTS + Prior + TT + Hub,84.0%,4.27,1.42x,1148.6,19.76
+Full MCTS (+BiDir +AdaptC),96.0%,3.67,1.16x,433.7,8.55
