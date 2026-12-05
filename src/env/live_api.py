@@ -1,6 +1,7 @@
 # src/env/live_api.py
 import json
 import sqlite3
+import time
 from pathlib import Path
 import requests
 import html
@@ -8,7 +9,7 @@ import re
 
 
 API_URL = "https://en.wikipedia.org/w/api.php"
-HEADERS = {"User-Agent": "WikiRacingMCTS-StudentProject/1.0"}
+HEADERS = {"User-Agent": "WikiRacingMCTS-StudentProject/1.0 (educational use)"}
 FILTER_PREFIXES = ("List of ", "Category:", "File:", "Help:", "Portal:", "Wikipedia:", "Template:")
 
 
@@ -36,6 +37,50 @@ class LiveWikiGraph:
         self.title_to_id: dict[str, int] = {}
         self.api_calls = 0
         self.cache_hits = 0
+        self.session = requests.Session()
+        self.session.headers.update(HEADERS)
+        self._last_request_at = 0.0
+        self._min_request_interval = 0.25
+
+    def _api_json(self, params: dict) -> dict:
+        """Call the Wikipedia API and return JSON with useful failure handling."""
+        last_error: Exception | None = None
+        for attempt in range(3):
+            try:
+                elapsed = time.monotonic() - self._last_request_at
+                if elapsed < self._min_request_interval:
+                    time.sleep(self._min_request_interval - elapsed)
+                self._last_request_at = time.monotonic()
+                response = self.session.get(API_URL, params=params, timeout=10)
+                if response.status_code == 429 or response.status_code >= 500:
+                    retry_after = response.headers.get("Retry-After")
+                    try:
+                        delay = float(retry_after) if retry_after else 2 ** attempt
+                    except ValueError:
+                        delay = 2 ** attempt
+                    if attempt < 2:
+                        time.sleep(min(max(delay, 1.0), 30.0))
+                        continue
+                response.raise_for_status()
+                try:
+                    payload = response.json()
+                except ValueError as exc:
+                    preview = response.text[:160].replace("\n", " ")
+                    raise RuntimeError(
+                        f"Wikipedia API returned non-JSON data (HTTP {response.status_code}): {preview!r}"
+                    ) from exc
+                if not isinstance(payload, dict):
+                    raise RuntimeError("Wikipedia API returned an unexpected JSON payload")
+                return payload
+            except (requests.RequestException, RuntimeError) as exc:
+                last_error = exc
+                if attempt < 2 and isinstance(exc, requests.RequestException):
+                    time.sleep(2 ** attempt)
+                    continue
+                break
+        if last_error is not None:
+            raise last_error
+        raise RuntimeError("Wikipedia API request failed without a response")
 
     def get_or_create_id(self, title: str) -> int:
         if title not in self.title_to_id:
@@ -52,7 +97,7 @@ class LiveWikiGraph:
             "redirects": 1,
             "format": "json",
         }
-        resp = requests.get(API_URL, params=params, headers=HEADERS, timeout=10).json()
+        resp = self._api_json(params)
         pages = resp.get("query", {}).get("pages", {})
         for page in pages.values():
             if "missing" not in page:
@@ -75,7 +120,7 @@ class LiveWikiGraph:
                 "pllimit": "max",
                 "format": "json",
             }
-            resp = requests.get(API_URL, params=params, headers=HEADERS, timeout=10).json()
+            resp = self._api_json(params)
             pages = resp.get("query", {}).get("pages", {})
             raw_links = []
             for page in pages.values():
@@ -110,7 +155,7 @@ class LiveWikiGraph:
                 "bllimit": "max",
                 "format": "json",
             }
-            resp = requests.get(API_URL, params=params, headers=HEADERS, timeout=10).json()
+            resp = self._api_json(params)
             raw_bls = [
                 bl["title"]
                 for bl in resp.get("query", {}).get("backlinks", [])
@@ -134,7 +179,7 @@ class LiveWikiGraph:
             "format": "json",
             "formatversion": 2,
         }
-        resp = requests.get(API_URL, params=params, headers=HEADERS, timeout=10).json()
+        resp = self._api_json(params)
         page_html = resp.get("parse", {}).get("text", "")
 
         # Match <a ... title="dst_title" ...>anchor text</a>

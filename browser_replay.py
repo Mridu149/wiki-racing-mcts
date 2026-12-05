@@ -1,8 +1,8 @@
 # browser_replay.py
 import random
 import time
-from urllib.parse import quote
-from playwright.sync_api import sync_playwright
+from urllib.parse import quote, unquote, urlparse
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError, sync_playwright
 
 from src.env.live_api import LiveWikiGraph
 from src.heuristics.live_semantic import LiveSemanticHeuristic
@@ -28,30 +28,57 @@ def replay_in_browser(path: list[str], executable_path: str | None = None) -> No
             src, dst = path[i], path[i + 1]
             dst_href = f"/wiki/{quote(dst.replace(' ', '_'))}"
 
-            # Find the first visible link in the article body pointing to dst
-            locator = page.locator(f'#mw-content-text a[href="{dst_href}"], #mw-content-text a[title="{dst}"]').first
+            # There may be several matching anchors: navboxes and hidden mobile
+            # menus often occur before the real article-body link in the DOM.
+            candidates = page.locator("#mw-content-text a[href*='/wiki/']")
+            locator = None
+            for j in range(candidates.count()):
+                candidate = candidates.nth(j)
+                if not candidate.is_visible():
+                    continue
+                href = candidate.get_attribute("href") or ""
+                title = unquote(urlparse(href).path.removeprefix("/wiki/")).replace("_", " ")
+                link_title = candidate.get_attribute("title") or ""
+                if title == dst or link_title == dst:
+                    locator = candidate
+                    break
 
-            if locator.count() > 0:
+            clicked = False
+            if locator is not None:
                 print(f"Hop {i + 1}: Clicking '{dst}' on '{src}'...")
-                locator.scroll_into_view_if_needed()
+                old_url = page.url
+                try:
+                    locator.scroll_into_view_if_needed(timeout=5000)
+                    locator.evaluate("""(el) => {
+                        el.style.backgroundColor = '#ffeb3b';
+                        el.style.outline = '3px solid #d32f2f';
+                        el.style.borderRadius = '3px';
+                        el.style.padding = '2px 4px';
+                    }""")
+                    time.sleep(0.8)
+                    locator.click(timeout=5000)
+                    page.wait_for_load_state("domcontentloaded", timeout=10000)
+                    clicked = page.url != old_url
+                except (PlaywrightTimeoutError, RuntimeError):
+                    # A sticky element or animation can intercept a normal click.
+                    # Force-click once, then verify that navigation occurred.
+                    try:
+                        locator.click(force=True, timeout=3000)
+                        page.wait_for_load_state("domcontentloaded", timeout=10000)
+                        clicked = page.url != old_url
+                    except (PlaywrightTimeoutError, RuntimeError):
+                        clicked = False
 
-                # Highlight the link so the audience can clearly see what gets clicked
-                locator.evaluate("""(el) => {
-                    el.style.backgroundColor = '#ffeb3b';
-                    el.style.outline = '3px solid #d32f2f';
-                    el.style.borderRadius = '3px';
-                    el.style.padding = '2px 4px';
-                }""")
-                time.sleep(1.5)
-
-                locator.click()
-                page.wait_for_load_state("domcontentloaded")
-                time.sleep(1.0)
-            else:
-                # Fallback if the link was inside a collapsed navbox or redirect
-                print(f"Hop {i + 1}: Link hidden/redirected, navigating directly to '{dst}'...")
-                page.goto(f"https://en.wikipedia.org/wiki/{quote(dst.replace(' ', '_'))}", wait_until="domcontentloaded")
-                time.sleep(1.2)
+            if not clicked:
+                # Handles hidden links, intercepted clicks, redirects, and pages
+                # where Wikipedia rendered a different DOM than expected.
+                print(f"Hop {i + 1}: Click unavailable, navigating directly to '{dst}'...")
+                page.goto(
+                    f"https://en.wikipedia.org/wiki/{quote(dst.replace(' ', '_'))}",
+                    wait_until="domcontentloaded",
+                    timeout=20000,
+                )
+            time.sleep(1.0)
 
         print(f"\nReached target: {path[-1]}! Close the browser window or press Enter here to exit.")
         input()
@@ -77,10 +104,12 @@ def main() -> None:
         heuristic,
         graph.get_or_create_id(start_title),
         graph.get_or_create_id(target_title),
-        simulations=15,
+        # Live API calls are expensive and rate-limited; a small budget is
+        # sufficient for a browser demonstration and keeps requests paced.
+        simulations=5,
         max_game_steps=10,
-        rollout_depth=2,
-        top_k=10,
+        rollout_depth=1,
+        top_k=5,
         use_prior=True,
         use_guided_rollout=True,
         use_tt=True,
