@@ -12,7 +12,8 @@ from src.agents.mcts_custom import custom_mcts
 def replay_in_browser(path: list[str], executable_path: str | None = None) -> None:
     """Visually click through the discovered Wikipedia path in a real browser."""
     with sync_playwright() as p:
-        launch_args = {"headless": False, "slow_mo": 400}
+        # Keep the browser visible, but do not artificially slow every action.
+        launch_args = {"headless": False, "slow_mo": 0}
         if executable_path:
             launch_args["executable_path"] = executable_path
 
@@ -22,7 +23,6 @@ def replay_in_browser(path: list[str], executable_path: str | None = None) -> No
         start_url = f"https://en.wikipedia.org/wiki/{quote(path[0].replace(' ', '_'))}"
         print(f"\nOpening: {path[0]}")
         page.goto(start_url, wait_until="domcontentloaded")
-        time.sleep(1.2)
 
         for i in range(len(path) - 1):
             src, dst = path[i], path[i + 1]
@@ -55,7 +55,8 @@ def replay_in_browser(path: list[str], executable_path: str | None = None) -> No
                         el.style.borderRadius = '3px';
                         el.style.padding = '2px 4px';
                     }""")
-                    time.sleep(0.8)
+                    # Briefly show the highlight without holding up the replay.
+                    time.sleep(0.1)
                     locator.click(timeout=5000)
                     page.wait_for_load_state("domcontentloaded", timeout=10000)
                     clicked = page.url != old_url
@@ -78,7 +79,7 @@ def replay_in_browser(path: list[str], executable_path: str | None = None) -> No
                     wait_until="domcontentloaded",
                     timeout=20000,
                 )
-            time.sleep(1.0)
+            # The navigation wait above is sufficient; avoid an extra fixed delay.
 
         print(f"\nReached target: {path[-1]}! Close the browser window or press Enter here to exit.")
         input()
